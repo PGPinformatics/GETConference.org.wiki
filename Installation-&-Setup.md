@@ -20,16 +20,18 @@ Note: if you are confused by some of the terminology below, feel free to check t
 <a id="installation--dependencies"></a>
 ## Installation & Dependencies
 
-This website requires you to have the following installed:
+In order to run the website locally, you'll need to have the following installed:
 
 * Ruby 2.6.3
 * Bundler 2.0
 * Jekyll 3.8.5
 
-Start by installing Ruby (see https://www.ruby-lang.org/en/documentation/installation/). Once you've sucessfully installed Ruby:
+Installation Instructions (in order):
+* Install Ruby via https://www.ruby-lang.org/en/documentation/installation/
+* Install Bundler: gem install bundler
+* Install Jekyll: gem install jekyll bundle
 
-* Install Bundler: `gem install bundler`
-* Install Jekyll: `gem install jekyll bundle`
+Proceeding with setup script.
 
 <a id="setup"></a>
 ## Setup
