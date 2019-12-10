@@ -16,7 +16,9 @@
 <!-- /MarkdownTOC -->
 
 <!-- CSS Code for Luna Notes -->
+
 <style>.luna { color: red; }</style>
+
 
 This page explains the different elements of the editing and publishing process. You may find it more practical to simply follow the [Editing Tutorial](Editing-Tutorial) doc instead.
 
