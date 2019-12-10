@@ -15,11 +15,6 @@
 
 <!-- /MarkdownTOC -->
 
-<!-- CSS Code for Luna Notes -->
-
-<style>.luna { color: red; }</style>
-
-
 This page explains the different elements of the editing and publishing process. You may find it more practical to simply follow the [Editing Tutorial](Editing-Tutorial) doc instead.
 
 **Note:** If you are editing from the Command Line, make sure you've read the [Installation & Setup](Installation-&-Setup), [Files & Directories Guide](Files-&-Directories-Guide), and [Building & Serving the Site](Building-&-Serving-the-Site) docs.
@@ -36,14 +31,16 @@ The basic gyst of our editing workflow is as follows:
 5. Merge the `staging` branch into `gh-pages`
 6. Test the changes locally again
 7. Push them to the production site
-8. **Admin only:** If all looks good, then merge `gh-pages` into master and push to `master` **<span style="color:red;">Note: Remove the references to `master`?</span>**
+8. **Admin only:** If all looks good, then merge `gh-pages` into master and push to `master`
+
+**Luna: Remove the references to `master`?**
 
 **Note:** depending on which approach you follow in the [Updating the Repo](updating-the-repo) section below, some of the above steps may not apply to you.
 
 <a id="writing-and-publishing-pages"></a>
 ## Writing and Publishing Pages
 
-**Note:** Please make sure you are always on the `staging` branch, unless otherwise indicated. <span class="luna">Improve wording here to differentiate btwn git/terminal approach vs. pull requests</span>
+**Note:** Please make sure you are always on the `staging` branch, unless otherwise indicated. **Luna: Improve wording here to differentiate btwn git/terminal approach vs. pull requests**
 
 <a id="markdown-or-html"></a>
 ### Markdown or HTML
@@ -72,7 +69,7 @@ For the `layout` field, you can use any of the layouts in the `_layouts` directo
 ### Collections
 
 
-New pages go in their respective years or collections. For example, to add an Agenda page to the 2016 conference, you would create the `agenda.md` file in the `get2016` folder (full path: `get2016/agenda.md`). To add a Sponsor to the 2015 site, you would create a file `collections/_sponsors2015/sponsor_name.md`. **<span class="luna">See if I can consolidate this paragraph with the one below the list.</span>**
+New pages go in their respective years or collections. For example, to add an Agenda page to the 2016 conference, you would create the `agenda.md` file in the `get2016` folder (full path: `get2016/agenda.md`). To add a Sponsor to the 2015 site, you would create a file `collections/_sponsors2015/sponsor_name.md`. **Luna: See if I can consolidate this paragraph with the one below the list.**
 
 Collections are a way to organize the subsections of the site's pages by content.
 
@@ -108,7 +105,7 @@ image: /get2010/images/George-Church.jpg
 George Church is Professor of Genetics, Harvard Medical School, Director of the Center for Computational Genetics. He is the founder of the Personal Genome Project (PGP), Chairman of PersonalGenomes.org, and PGP#1. He is the recipient of the Franklin Institute's 2011 Bower Award and Prize for Achievement in Science.
 ```
 
-**Note: the Judges collection also has an `order` field, so that judges appear in the proper order on the page.** <span style="color: red;">See if I can fix the page code so that the order field is no longer necessary</span>
+**Note: the Judges collection also has an `order` field, so that judges appear in the proper order on the page.** <span style="color: red;">See if I can fix the page code so that the order field is no longer necessary
 
 **Awards**
 
@@ -153,7 +150,7 @@ twitter: https://twitter.com/hdexplore
 <a id="updating-the-repo"></a>
 ## Updating the Repo
 
-Once you're totally done with your page or collection/subsection <span class="luna">[pick word]</span>, you have two options:
+Once you're totally done with your page or collection/subsection [**Luna: pick word**], you have two options:
 
 1. Go to the [PGP Global - Staging repo](https://github.com/pgpglobal/staging) and manually add the pages with the editor there.
 2. Commit locally and then push to to the [staging repo](https://github.com/pgpglobal/staging)
@@ -163,7 +160,7 @@ Once you're totally done with your page or collection/subsection <span class="lu
 
 1. Finish the page on your computer, then navigate to the the PGP Global staging repo. The relevant links are:
 
-<span class="luna">I need to totally rewrite these links</span>
+**Luna: I need to totally rewrite these links**
 
 * Finished Pages: https://github.com/pgpglobal/staging/tree/staging/collections/_pages
 * Author Page: https://github.com/pgpglobal/staging/tree/staging/collections/_authors
