@@ -22,16 +22,18 @@ Note: if you are confused by some of the terminology below, feel free to check t
 
 In order to run the website locally, you'll need to have the following installed:
 
+* Git
 * Ruby 2.6.3
 * Bundler 2.0
 * Jekyll 3.8.5
 
 Installation Instructions (in order):
-* Install Ruby via https://www.ruby-lang.org/en/documentation/installation/
+* Install Git: https://git-scm.com/downloads
+* Install Ruby: https://www.ruby-lang.org/en/documentation/installation/
 * Install Bundler: gem install bundler
 * Install Jekyll: gem install jekyll bundle
 
-Proceed to the Setup section.
+Proceed to the [Setup](#setup) section.
 
 <a id="setup"></a>
 ## Setup
