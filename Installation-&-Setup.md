@@ -2,7 +2,7 @@
 
 <!-- MarkdownTOC -->
 
-* [Installation & Dependencies](#installation--dependencies)
+* [Dependencies](#dependencies)
 * [Setup](#setup)
   * [Automated Setup](#automated-setup)
   * [Manual Setup](#manual-setup)
@@ -17,8 +17,8 @@
 
 Note: if you are confused by some of the terminology below, feel free to check the [Glossary](Glossary).
 
-<a id="installation--dependencies"></a>
-## Installation & Dependencies
+<a id="dependencies"></a>
+## Dependencies
 
 In order to run the website locally, you'll need to have the following installed:
 
@@ -31,7 +31,7 @@ Installation Instructions (in order):
 * Install Bundler: gem install bundler
 * Install Jekyll: gem install jekyll bundle
 
-Proceeding with setup script.
+Proceed to the Setup section.
 
 <a id="setup"></a>
 ## Setup
