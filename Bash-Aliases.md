@@ -91,4 +91,7 @@ alias gbls="git for-each-ref --sort=committerdate refs/heads/ --format='%(HEAD) 
 
 # Same as above, but for remote branches specifically
 alias gblsr="git for-each-ref --sort=committerdate refs/remotes/origin --format='%(HEAD) %(color:yellow)%(refname:short)%(color:reset) - %(color:red)%(objectname:short)%(color:reset) - %(contents:subject) - %(authorname) (%(color:green)%(committerdate:relative)%(color:reset))'"
+
+# See what remote branches the local branches are tracking
+alias gbtrack="git branch -vv --format='%(HEAD) %(color:yellow)%(refname:short)%(color:reset) - %(color:red)%(objectname:short)%(color:reset) - [%(color:green)%(upstream:short)%(color:reset)] - %(contents:subject) - %(authorname) (%(color:green)%(committerdate:relative)%(color:reset))'"
 ```

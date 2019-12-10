@@ -12,6 +12,7 @@
   * [Dealing with the Merge Conflict](#dealing-with-the-merge-conflict)
     * [Strategy 1: Git Checkout](#strategy-1-git-checkout)
     * [Strategy 2: Git Stash](#strategy-2-git-stash)
+* [Dealing With Rebases](#dealing-with-rebases)
 
 <!-- /MarkdownTOC -->
 
@@ -312,3 +313,9 @@ git stash pop stash@{1} # Pops the second layer stash back out
 
 While `git stash` can save you some of the merge conflict issues, git may still be a bit stubborn if for example, you modified a file without commiting it, and are trying to pop that same file off the stash. This is another situation where I might use a copy/paste hack and just c/p the contents into a new file, delete the saved file, and then pop the stashed version back out, so I can incorporate the new modifications.
 
+<a id="dealing-with-rebases"></a>
+## Dealing With Rebases
+
+```bash
+git reset --hard remote/branch # automatically reset head to match remote (i.e. discard extra local commits)
+```

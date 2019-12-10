@@ -1,5 +1,3 @@
-The following snippets and techniques may be relevant or helpful when working on posts:
-
 <!-- MarkdownTOC -->
 
 * [Writing Markdown in HTML Files](#writing-markdown-in-html-files)
@@ -7,6 +5,12 @@ The following snippets and techniques may be relevant or helpful when working on
 * [Linking to other local posts](#linking-to-other-local-posts)
 
 <!-- /MarkdownTOC -->
+
+Jekyll lets you write pages in either Markdown or HTML. You will probably find it easier to write pages in Markdown, unless you are already familiar with HTML. While HTML allows for greater control, it requires greater proficiency. Feel free to consult this [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), or this [HTML Cheatsheet](https://web.stanford.edu/group/csp/cs21/htmlcheatsheet.pdf).
+
+You can use HTML in Markdown files, and vice-versa. The file extension determines what your main mode of writing will be. See the [Editing Techniques](Editing-Techniques) doc for more info.
+
+The following snippets and techniques may be relevant or helpful when working on posts:
 
 <a id="writing-markdown-in-html-files"></a>
 ## Writing Markdown in HTML Files
