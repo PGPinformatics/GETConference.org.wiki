@@ -6,14 +6,12 @@
 * [Setup](#setup)
   * [Automated Setup](#automated-setup)
   * [Manual Setup](#manual-setup)
-    * [Update Git's Index](#update-gits-index)
-      * [About Secondary Config Files:](#about-secondary-config-files)
-    * [Sync the Docs and Repos](#sync-the-docs-and-repos)
-    * [Setup Branch Tracking & Push Settings](#setup-branch-tracking--push-settings)
 * [Run the Server](#run-the-server)
 * [Troubleshooting](#troubleshooting)
 
 <!-- /MarkdownTOC -->
+
+NOTE: These docs need to be updated for the new repo.
 
 Note: if you are confused by some of the terminology below, feel free to check the [Glossary](Glossary).
 
@@ -37,6 +35,8 @@ Proceed to the [Setup](#setup) section.
 
 <a id="setup"></a>
 ## Setup
+
+NOTE: This section is out of date, and will eventually be updated to reflect the new repo.
 
 Clone the repo & `cd` (change directory) into the repo's `root` (aka top) directory:
 
